@@ -46,3 +46,6 @@ data/gen_dataset.py
 
 # Alembic - keep migrations but not cache
 backend/alembic/__pycache__/
+
+# CI workflows (require workflow scope token)
+.github/
