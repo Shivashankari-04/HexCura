@@ -1,0 +1,22 @@
+# Render Blueprint: backend API + Java reminder service. Frontend goes on Vercel. Database: Supabase.
+services:
+  - type: web
+    name: carebridge-api
+    runtime: docker
+    dockerfilePath: ./backend/Dockerfile
+    dockerContext: .
+    healthCheckPath: /health
+    envVars:
+      - {key: DATABASE_URL, sync: false}        # Supabase pooler connection string
+      - {key: JWT_SECRET, generateValue: true}
+      - {key: CORS_ORIGINS, sync: false}        # https://your-app.vercel.app
+      - {key: PUBLIC_APP_URL, sync: false}      # https://your-app.vercel.app
+      - {key: REMINDER_SERVICE_URL, sync: false}  # optional (Java service URL)
+      - {key: AUTO_SEED, value: "true"}         # seeds in the background when the DB is empty
+      - {key: SEED_PATIENTS, value: "1200"}     # lighter for free-tier memory
+  - type: web
+    name: carebridge-reminders
+    runtime: docker
+    dockerfilePath: ./reminder-service/Dockerfile
+    dockerContext: ./reminder-service
+    healthCheckPath: /health

@@ -1,0 +1,48 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.so
+.venv/
+venv/
+env/
+*.egg-info/
+dist/
+build/
+
+# Environment
+.env
+.env.*
+!.env.example
+
+# ML artifacts (large files)
+ml/artifacts/*.joblib
+ml/artifacts/*.pkl
+
+# Node
+frontend/node_modules/
+frontend/.vite/
+frontend/dist/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+logs/
+
+# Data (large dataset files)
+# data/diabetic_data.csv  # keep this - it's needed for retraining
+data/gen_dataset.py
+
+# Alembic - keep migrations but not cache
+backend/alembic/__pycache__/

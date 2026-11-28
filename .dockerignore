@@ -1,0 +1,9 @@
+.git
+**/node_modules
+**/__pycache__
+**/.venv
+venv
+frontend/dist
+reminder-service/target
+ml/artifacts/*.joblib
+.env

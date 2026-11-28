@@ -1,0 +1,213 @@
+{
+  "version": "cb-20261128-0641",
+  "model": "logreg",
+  "trained_at": "2026-11-28T06:41:46.980598+00:00",
+  "dataset": "Synthetic (UCI-shaped) fallback",
+  "target": "Readmitted within 30 days (readmitted == '<30')",
+  "features": [
+    "age_mid",
+    "time_in_hospital",
+    "num_lab_procedures",
+    "num_procedures",
+    "num_medications",
+    "number_outpatient",
+    "number_emergency",
+    "number_inpatient",
+    "number_diagnoses",
+    "prior_visits_total",
+    "comorbidity_count",
+    "insulin_change",
+    "insulin_use",
+    "med_changed",
+    "diabetes_med",
+    "a1c_tested",
+    "a1c_high",
+    "diag_circulatory",
+    "diag_respiratory",
+    "diag_digestive",
+    "diag_diabetes",
+    "diag_injury",
+    "diag_musculoskeletal",
+    "diag_genitourinary",
+    "diag_neoplasms",
+    "diag_other",
+    "discharge_home",
+    "discharge_snf",
+    "discharge_homehealth",
+    "discharge_other",
+    "adm_emergency",
+    "adm_urgent",
+    "adm_elective",
+    "adm_other"
+  ],
+  "thresholds": {
+    "medium": 0.15756066224893767,
+    "high": 0.22278287493255694
+  },
+  "metrics": {
+    "auroc": 0.6327,
+    "pr_auc": 0.2756,
+    "brier": 0.1271,
+    "base_rate": 0.1573,
+    "n_train": 2250,
+    "n_test": 750,
+    "comparison": {
+      "logreg": {
+        "auroc": 0.6348154902381463,
+        "pr_auc": 0.2771153866330405
+      },
+      "xgb": {
+        "auroc": 0.5962642136880498,
+        "pr_auc": 0.23692502105570773
+      }
+    },
+    "selected": "logreg",
+    "calibration": [
+      {
+        "predicted": 0.0744,
+        "observed": 0.1064
+      },
+      {
+        "predicted": 0.0988,
+        "observed": 0.0638
+      },
+      {
+        "predicted": 0.1167,
+        "observed": 0.1505
+      },
+      {
+        "predicted": 0.1327,
+        "observed": 0.1277
+      },
+      {
+        "predicted": 0.1522,
+        "observed": 0.117
+      },
+      {
+        "predicted": 0.1762,
+        "observed": 0.1935
+      },
+      {
+        "predicted": 0.2104,
+        "observed": 0.1915
+      },
+      {
+        "predicted": 0.3004,
+        "observed": 0.3085
+      }
+    ],
+    "fairness": {
+      "gender": [
+        {
+          "group": "Female",
+          "n": 400,
+          "base_rate": 0.155,
+          "auroc": 0.624,
+          "high_risk_rate": 0.145,
+          "recall_at_medium": 0.565,
+          "false_positive_rate": 0.37
+        },
+        {
+          "group": "Male",
+          "n": 350,
+          "base_rate": 0.16,
+          "auroc": 0.641,
+          "high_risk_rate": 0.16,
+          "recall_at_medium": 0.589,
+          "false_positive_rate": 0.388
+        }
+      ],
+      "race": [
+        {
+          "group": "AfricanAmerican",
+          "n": 140,
+          "base_rate": 0.1714,
+          "auroc": 0.677,
+          "high_risk_rate": 0.1429,
+          "recall_at_medium": 0.5,
+          "false_positive_rate": 0.319
+        },
+        {
+          "group": "Asian",
+          "n": 40,
+          "base_rate": 0.15,
+          "auroc": 0.637,
+          "high_risk_rate": 0.15,
+          "recall_at_medium": 0.667,
+          "false_positive_rate": 0.412
+        },
+        {
+          "group": "Caucasian",
+          "n": 441,
+          "base_rate": 0.1542,
+          "auroc": 0.622,
+          "high_risk_rate": 0.1451,
+          "recall_at_medium": 0.559,
+          "false_positive_rate": 0.389
+        },
+        {
+          "group": "Hispanic",
+          "n": 56,
+          "base_rate": 0.1071,
+          "auroc": 0.593,
+          "high_risk_rate": 0.1607,
+          "recall_at_medium": 0.5,
+          "false_positive_rate": 0.34
+        },
+        {
+          "group": "Other",
+          "n": 39,
+          "base_rate": 0.1538,
+          "auroc": 0.662,
+          "high_risk_rate": 0.2051,
+          "recall_at_medium": 0.833,
+          "false_positive_rate": 0.394
+        },
+        {
+          "group": "Unknown",
+          "n": 34,
+          "base_rate": 0.2353,
+          "auroc": 0.572,
+          "high_risk_rate": 0.2059,
+          "recall_at_medium": 0.75,
+          "false_positive_rate": 0.5
+        }
+      ],
+      "age_band": [
+        {
+          "group": "50-69",
+          "n": 305,
+          "base_rate": 0.1541,
+          "auroc": 0.661,
+          "high_risk_rate": 0.1738,
+          "recall_at_medium": 0.574,
+          "false_positive_rate": 0.368
+        },
+        {
+          "group": "70+",
+          "n": 371,
+          "base_rate": 0.1752,
+          "auroc": 0.588,
+          "high_risk_rate": 0.1429,
+          "recall_at_medium": 0.554,
+          "false_positive_rate": 0.395
+        },
+        {
+          "group": "<50",
+          "n": 74,
+          "base_rate": 0.0811,
+          "auroc": 0.775,
+          "high_risk_rate": 0.1081,
+          "recall_at_medium": 0.833,
+          "false_positive_rate": 0.338
+        }
+      ]
+    }
+  },
+  "intended_use": "Decision support to prioritise follow-up. Not a diagnostic tool; every High-risk flag requires clinician review.",
+  "limitations": [
+    "Trained on diabetic inpatients from 1999-2008 US hospitals; may not generalise.",
+    "Race is excluded from model inputs but is audited for equity.",
+    "Probabilities are calibrated on historical data, not prospectively validated."
+  ]
+}

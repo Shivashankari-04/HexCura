@@ -1,0 +1,21 @@
+intervention_type,trigger_driver,description,effort_level,minutes,cost,expected_risk_reduction,owner_role,resource
+48-hour follow-up call,any,Nurse calls within 48 hours to check symptoms and medication use,Low,15,25,0.08,Nurse,call
+PCP appointment within 7 days,number_inpatient,Book a primary-care visit within 7 days of discharge,Medium,20,60,0.12,Care Coordinator,pcp_appt
+Home visit by nurse,number_inpatient,In-home nurse assessment within 72 hours,High,60,180,0.15,Home Health Nurse,home_visit
+Chronic care management enrolment,comorbidity_count,Enrol in chronic care programme with monthly check-ins,Medium,30,90,0.10,Care Coordinator,pcp_appt
+Urgent-care access education,number_emergency,Teach when to call the clinic versus the ER; give a direct number,Low,15,20,0.07,Nurse,education
+Social work referral,number_emergency,"Assess housing, food and support needs",Medium,45,110,0.09,Social Worker,social_work
+Social work referral,prior_visits_total,Assess barriers causing repeated visits,Medium,45,110,0.09,Social Worker,social_work
+Medication reconciliation,num_medications,Pharmacist reviews all medications for duplicates and interactions,Medium,30,70,0.12,Pharmacist,med_review
+Medication reconciliation,number_diagnoses,Review medication list across all diagnoses,Medium,30,70,0.10,Pharmacist,med_review
+Medication review after insulin change,insulin_change,Confirm insulin dosing and technique with the patient,Medium,20,55,0.10,Pharmacist,med_review
+Diabetes self-management education,insulin_change,Teach glucose monitoring and insulin use,Medium,40,80,0.08,Diabetes Educator,education
+Diabetes self-management education,a1c_high,Teach glucose control and diet,Medium,40,80,0.09,Diabetes Educator,education
+Diabetes self-management education,diabetes_med,Reinforce medication adherence and monitoring,Low,25,50,0.06,Diabetes Educator,education
+Home health nursing visit,time_in_hospital,Skilled nursing visits after a long stay,High,60,180,0.12,Home Health Nurse,home_visit
+Transition-of-care call with facility,discharge_snf,Hand-off call with the receiving nursing facility,Low,20,30,0.08,Nurse,call
+Transition-of-care call with facility,discharge_homehealth,Confirm the home-health agency has the care plan,Low,20,30,0.07,Nurse,call
+Transition-of-care call with facility,discharge_other,Confirm where the patient went and who owns follow-up,Low,20,30,0.07,Nurse,call
+Transport assistance,age_mid,Arrange rides to follow-up appointments,Low,15,40,0.05,Care Coordinator,transport
+Social work referral,age_mid,Check support at home for older adults,Medium,45,110,0.08,Social Worker,social_work
+Medication review,med_changed,Check understanding of changed medications,Low,20,45,0.07,Pharmacist,med_review
